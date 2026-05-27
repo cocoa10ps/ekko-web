@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EKKO - Cuadros Personalizados</title>
+    <style>
+        /* Estilos generales y fondo negro */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        /* Sección del Banner */
+        .banner {
+            width: 100%;
+            background-color: #000;
+        }
+        .banner img {
+            width: 100%;
+            max-width: 1200px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Rectángulo de Presentación */
+        .intro-container {
+            background-color: #0f0f0f;
+            border: 1px solid #222;
+            padding: 40px 30px;
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+        }
+        .intro-container h1 {
+            font-size: 32px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        .intro-container p {
+            font-size: 18px;
+            color: #dddddd;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Sección de Precios y Composición (Dividido en 2 columnas) */
+        .pricing-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        .column {
+            flex: 1;
+            min-width: 320px;
+        }
+        .column h2 {
+            font-size: 18px;
+            margin-bottom: 30px;
+            letter-spacing: 1.5px;
+        }
+
+        /* Tabla de Precios */
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        .price-table td {
+            padding: 15px 0;
+            border-bottom: 1px solid #333;
+            font-size: 16px;
+        }
+        .price-table td:nth-child(1) {
+            text-align: left;
+            font-weight: bold;
+        }
+        .price-table td:nth-child(2) {
+            text-align: center;
+            color: #aaa;
+        }
+        .price-table td:nth-child(3) {
+            text-align: right;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Contenedores de imágenes para reemplazar */
+        .placeholder-img {
+            width: 100%;
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 10px;
+            box-sizing: border-box;
+            display: block;
+        }
+
+        /* Sección Destacada */
+        .featured-frame {
+            margin: 60px auto;
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        .featured-frame h2 {
+            font-size: 18px;
+            letter-spacing: 1.5px;
+            margin-bottom: 25px;
+        }
+        .featured-card {
+            background-color: #0f0f0f;
+            border: 1px solid #222;
+            padding: 20px;
+            border-radius: 12px;
+            display: inline-block;
+        }
+        .featured-card img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 6px;
+        }
+
+        /* Footer y Contacto */
+        .footer {
+            padding: 50px 20px;
+            background-color: #050505;
+            border-top: 1px solid #111;
+        }
+        .footer p {
+            font-size: 16px;
+            color: #cccccc;
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+            line-height: 1.7;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            align-items: center;
+        }
+        .social-icons a {
+            transition: transform 0.3s ease;
+            display: inline-block;
+        }
+        .social-icons a:hover {
+            transform: scale(1.15);
+        }
+        .social-icons img {
+            width: 45px;
+            height: 45px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <img src="banner_ekko.png" alt="EKKO Banner Principal">
+    </div>
+
+    <div class="intro-container">
+        <h1>Hola, somos EKKO.</h1>
+        <p>Creamos cuadros personalizados que transforman tus espacios y reflejan tu esencia única!!</p>
+    </div>
+
+    <section class="pricing-section">
+        
+        <div class="column">
+            <h2>PRECIOS Y MEDIDAS</h2>
+            <table class="price-table">
+                <tr>
+                    <td>Tamaño A5</td>
+                    <td>16 x 23 cm</td>
+                    <td>S/. 30 soles</td>
+                </tr>
+                <tr>
+                    <td>Tamaño A4</td>
+                    <td>25 x 35 cm</td>
+                    <td>S/. 50 soles</td>
+                </tr>
+                <tr>
+                    <td>Tamaño A3</td>
+                    <td>35 x 45 cm</td>
+                    <td>S/. 70 soles</td>
+                </tr>
+                <tr>
+                    <td>Tamaño A2</td>
+                    <td>45 x 65 cm</td>
+                    <td>S/. 130 soles</td>
+                </tr>
+            </table>
+            <img src="foto_tamanos.png" alt="Comparación de tamaños de cuadros" class="placeholder-img">
+        </div>
+
+        <div class="column">
+            <h2>COMPOSICIÓN</h2>
+            <img src="foto_composicion.png" alt="Estructura y materiales del cuadro" class="placeholder-img">
+        </div>
+    </section>
+
+    <section class="featured-frame">
+        <h2>NUESTROS DISEÑOS EXCLUSIVOS</h2>
+        <div class="featured-card">
+            <img src="cuadro_messi.jpg" alt="Cuadro Edición Especial Messi">
+            <h3 style="margin: 15px 0 5px 0; font-size: 18px;">Edición Especial Messi</h3>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Ofrecemos envíos gratis a cualquier estación de tren de Lima y también se realizan envíos a todo el Perú.<br>Para más información, contáctanos por WhatsApp.</p>
+        
+        <div class="social-icons">
+            <a href="https://wa.me/51927706985" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Contactar por WhatsApp">
+            </a>
+            <a href="https://www.instagram.com/zz.ooq12/" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Síguenos en Instagram">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
